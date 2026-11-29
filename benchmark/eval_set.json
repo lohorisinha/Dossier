@@ -1,0 +1,39 @@
+[
+  {
+    "label": "smaclify-internshala",
+    "type": "static",
+    "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831",
+    "questions": [
+      {"q": "What is the stipend?", "expect": ["15,000", "20,000"]},
+      {"q": "How long is the internship?", "expect": ["3 months"]},
+      {"q": "Where is the company located?", "expect": ["pune"]},
+      {"q": "What is the last date to apply?", "expect": ["20 dec"]},
+      {"q": "Which skills are required?", "expect": ["node.js", "debugging"]},
+      {"q": "Is this internship in-office or remote?", "expect": ["in-office"]}
+    ]
+  },
+  {
+    "label": "hoogway-unstop",
+    "type": "js-heavy",
+    "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800",
+    "questions": [
+      {"q": "What is the stipend?", "expect": ["15,000", "40,000"]},
+      {"q": "What is the duration of the internship?", "expect": ["6 months"]},
+      {"q": "Where is the internship located?", "expect": ["bangalore"]},
+      {"q": "Which skills are required?", "expect": ["python", "javascript", "java"]},
+      {"q": "What is the last date to apply?", "expect": ["16 nov"]}
+    ]
+  },
+  {
+    "label": "nhai-internship",
+    "type": "js-heavy",
+    "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign",
+    "questions": [
+      {"q": "How long is the Winter Internship?", "expect": ["1 month"]},
+      {"q": "How long is the Term Internship?", "expect": ["6 months"]},
+      {"q": "How long is the Summer Internship?", "expect": ["2 months"]},
+      {"q": "What is the last date to apply for the Winter and Term internships?", "expect": ["10 november 2026"]},
+      {"q": "Which internship programmes are offered?", "expect": ["winter", "term", "summer"]}
+    ]
+  }
+]
