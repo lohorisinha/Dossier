@@ -1,0 +1,17 @@
+venv/
+chroma_db/
+**/.env
+.git
+.gitignore
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+**/node_modules/
+frontend/
+benchmark/
+docs/
+check_render.py
+render_dump.txt
+after_click.txt
+README.md
+LICENSE
