@@ -1,0 +1,357 @@
+{
+  "label": "docker",
+  "note": "wifi, docker compose, solo pool, laptop idle",
+  "index_runs": 3,
+  "cached_runs": 5,
+  "summary": {
+    "urls": 3,
+    "questions": 16,
+    "chunks_total": 46,
+    "index_s": {
+      "n": 9,
+      "median": 14.306,
+      "p95": 26.537,
+      "min": 1.413,
+      "max": 26.537
+    },
+    "cold_query_s": {
+      "n": 16,
+      "median": 0.617,
+      "p95": 0.832,
+      "min": 0.46,
+      "max": 0.869
+    },
+    "cached_query_s": {
+      "n": 80,
+      "median": 0.048,
+      "p95": 0.069,
+      "min": 0.045,
+      "max": 0.097
+    },
+    "retrieval_hit_rate": 0.875,
+    "answer_hit_rate": 0.812
+  },
+  "results": [
+    {
+      "label": "smaclify-internshala",
+      "type": "static",
+      "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831",
+      "index_times_s": [
+        3.769,
+        1.413,
+        1.46
+      ],
+      "chunks_indexed": 23,
+      "rendered": false,
+      "questions": [
+        {
+          "q": "What is the stipend?",
+          "expect": [
+            "15,000",
+            "20,000"
+          ],
+          "cold_s": 0.46,
+          "cached_s": [
+            0.051,
+            0.047,
+            0.047,
+            0.048,
+            0.051
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The stipend is ₹15,000 to ₹20,000 per month."
+        },
+        {
+          "q": "How long is the internship?",
+          "expect": [
+            "3 months"
+          ],
+          "cold_s": 0.665,
+          "cached_s": [
+            0.048,
+            0.063,
+            0.048,
+            0.051,
+            0.046
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The internship lasts 3 months."
+        },
+        {
+          "q": "Where is the company located?",
+          "expect": [
+            "pune"
+          ],
+          "cold_s": 0.566,
+          "cached_s": [
+            0.047,
+            0.047,
+            0.097,
+            0.048,
+            0.046
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "Pune."
+        },
+        {
+          "q": "What is the last date to apply?",
+          "expect": [
+            "20 dec"
+          ],
+          "cold_s": 0.663,
+          "cached_s": [
+            0.045,
+            0.045,
+            0.045,
+            0.047,
+            0.053
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The last date to apply is 20 Dec '26."
+        },
+        {
+          "q": "Which skills are required?",
+          "expect": [
+            "node.js",
+            "debugging"
+          ],
+          "cold_s": 0.532,
+          "cached_s": [
+            0.047,
+            0.047,
+            0.069,
+            0.053,
+            0.046
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The role requires the following skills:\n\n- JavaScript  \n- Node.js  \n- Backend development  \n- Problem solving  \n- Debugging"
+        },
+        {
+          "q": "Is this internship in-office or remote?",
+          "expect": [
+            "in-office"
+          ],
+          "cold_s": 0.531,
+          "cached_s": [
+            0.046,
+            0.05,
+            0.047,
+            0.046,
+            0.047
+          ],
+          "retrieval_hit": false,
+          "answer_hit": false,
+          "answer": "I could not find that in the provided page."
+        }
+      ]
+    },
+    {
+      "label": "hoogway-unstop",
+      "type": "js-heavy",
+      "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800",
+      "index_times_s": [
+        26.29,
+        25.743,
+        26.537
+      ],
+      "chunks_indexed": 13,
+      "rendered": true,
+      "questions": [
+        {
+          "q": "What is the stipend?",
+          "expect": [
+            "15,000",
+            "40,000"
+          ],
+          "cold_s": 0.695,
+          "cached_s": [
+            0.048,
+            0.053,
+            0.047,
+            0.092,
+            0.047
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The internship offers a monthly stipend ranging from ₹15,000 to ₹40,000."
+        },
+        {
+          "q": "What is the duration of the internship?",
+          "expect": [
+            "6 months"
+          ],
+          "cold_s": 0.572,
+          "cached_s": [
+            0.047,
+            0.048,
+            0.057,
+            0.054,
+            0.054
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The internship lasts 6 months."
+        },
+        {
+          "q": "Where is the internship located?",
+          "expect": [
+            "bangalore"
+          ],
+          "cold_s": 0.687,
+          "cached_s": [
+            0.048,
+            0.05,
+            0.047,
+            0.047,
+            0.05
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The internship is located in Bangalore."
+        },
+        {
+          "q": "Which skills are required?",
+          "expect": [
+            "python",
+            "javascript",
+            "java"
+          ],
+          "cold_s": 0.832,
+          "cached_s": [
+            0.046,
+            0.048,
+            0.055,
+            0.058,
+            0.048
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "**Required skills**\n\n- Proficiency in at least one of: Python, JavaScript/TypeScript, or Java  \n- Familiarity with REST APIs  \n- SQL knowledge (e.g., Postgres)  \n- Git version‑control  \n- Strong debugging and problem‑solving abilities  \n- Clear communication and ownership of work  \n- Quick learning and adaptability to new tools and changing requirements  \n\n(Experience with WebSockets/WebRTC, React, Docker, or cloud deployment is beneficial but not mandatory.)"
+        },
+        {
+          "q": "What is the last date to apply?",
+          "expect": [
+            "16 nov"
+          ],
+          "cold_s": 0.509,
+          "cached_s": [
+            0.048,
+            0.048,
+            0.047,
+            0.048,
+            0.088
+          ],
+          "retrieval_hit": false,
+          "answer_hit": false,
+          "answer": "I could not find that in the provided page."
+        }
+      ]
+    },
+    {
+      "label": "nhai-internship",
+      "type": "js-heavy",
+      "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign",
+      "index_times_s": [
+        13.804,
+        14.478,
+        14.306
+      ],
+      "chunks_indexed": 10,
+      "rendered": true,
+      "questions": [
+        {
+          "q": "How long is the Winter Internship?",
+          "expect": [
+            "1 month"
+          ],
+          "cold_s": 0.763,
+          "cached_s": [
+            0.048,
+            0.054,
+            0.061,
+            0.056,
+            0.057
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The Winter Internship lasts 1 month."
+        },
+        {
+          "q": "How long is the Term Internship?",
+          "expect": [
+            "6 months"
+          ],
+          "cold_s": 0.517,
+          "cached_s": [
+            0.055,
+            0.053,
+            0.051,
+            0.048,
+            0.047
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The Term Internship lasts 6 months (January – June)."
+        },
+        {
+          "q": "How long is the Summer Internship?",
+          "expect": [
+            "2 months"
+          ],
+          "cold_s": 0.537,
+          "cached_s": [
+            0.05,
+            0.048,
+            0.048,
+            0.053,
+            0.064
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The Summer Internship is 2 months long (May – July)."
+        },
+        {
+          "q": "What is the last date to apply for the Winter and Term internships?",
+          "expect": [
+            "10 november 2026"
+          ],
+          "cold_s": 0.751,
+          "cached_s": [
+            0.052,
+            0.048,
+            0.051,
+            0.051,
+            0.049
+          ],
+          "retrieval_hit": true,
+          "answer_hit": true,
+          "answer": "The last date to apply for both the Winter Internship 2026‑2027 and the Term Internship 2027 is **10 November 2026**."
+        },
+        {
+          "q": "Which internship programmes are offered?",
+          "expect": [
+            "winter",
+            "term",
+            "summer"
+          ],
+          "cold_s": 0.869,
+          "cached_s": [
+            0.094,
+            0.052,
+            0.048,
+            0.05,
+            0.053
+          ],
+          "retrieval_hit": true,
+          "answer_hit": false,
+          "answer": "- Winter Internship Programme (1 month) – December 26 2026 to January 27 2027  \n- Term Internship Programme (6 months) – January 27 2027 to June 27 2027"
+        }
+      ]
+    }
+  ]
+}
