@@ -43,6 +43,13 @@ class QueryRequest(BaseModel):
     url: str
     question: str
 
+def collection_exists(collection_name: str) -> bool:
+    try:
+        chroma_client.get_collection(name=collection_name)
+        return True
+    except Exception:
+        return False
+
 @app.get("/")
 def root():
     return {"message": "dossier is alive"}
@@ -75,7 +82,7 @@ async def scrape(request: ScrapeRequest):
 def index(request: ScrapeRequest):
     collection_name = url_to_collection_name(request.url)
 
-    if is_url_indexed(redis_client, request.url):
+    if is_url_indexed(redis_client, request.url) and collection_exists(collection_name):
         return {
             "url": request.url,
             "collection": collection_name,
