@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: worker
+  template:
+    metadata:
+      labels:
+        app: worker
+    spec:
+      shareProcessNamespace: true
+      containers:
+        - name: worker
+          image: ghcr.io/lohorisinha/dossier-backend:latest
+          command:
+            - celery
+            - -A
+            - backend.app.celery_app
+            - worker
+            - --loglevel=info
+            - --pool=solo
+          envFrom:
+            - secretRef:
+                name: dossier-secrets
+          volumeMounts:
+            - name: chroma-data
+              mountPath: /app/chroma_db
+            - name: dshm
+              mountPath: /dev/shm
+      volumes:
+        - name: chroma-data
+          persistentVolumeClaim:
+            claimName: chroma-data
+        - name: dshm
+          emptyDir:
+            medium: Memory
+            sizeLimit: 1Gi
