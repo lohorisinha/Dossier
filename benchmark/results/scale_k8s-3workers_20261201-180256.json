@@ -1,0 +1,258 @@
+{
+  "label": "k8s-3workers",
+  "note": "kind, 3 worker replicas, same 9 jobs per run, default celery settings",
+  "summary": {
+    "urls_per_run": 9,
+    "runs": 3,
+    "clean_runs": 3,
+    "failed_jobs": 0,
+    "total_s": {
+      "median": 49.57,
+      "min": 46.5,
+      "max": 53.6
+    },
+    "jobs_per_min": 10.89
+  },
+  "runs": [
+    {
+      "submit_s": 1.62,
+      "total_s": 53.6,
+      "ok": 9,
+      "failed": 0,
+      "jobs": [
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r1",
+          "finish_s": 6.03,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r2",
+          "finish_s": 6.11,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r3",
+          "finish_s": 6.2,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r1",
+          "finish_s": 31.46,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r2",
+          "finish_s": 34.82,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r3",
+          "finish_s": 34.91,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r1",
+          "finish_s": 46.13,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r2",
+          "finish_s": 51.26,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r3",
+          "finish_s": 53.6,
+          "status": "SUCCESS",
+          "chunks_indexed": 8,
+          "rendered": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "submit_s": 1.65,
+      "total_s": 46.5,
+      "ok": 9,
+      "failed": 0,
+      "jobs": [
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r1",
+          "finish_s": 6.01,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r2",
+          "finish_s": 6.1,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r3",
+          "finish_s": 6.19,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r1",
+          "finish_s": 31.17,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r2",
+          "finish_s": 31.26,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r3",
+          "finish_s": 31.34,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r1",
+          "finish_s": 46.33,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r2",
+          "finish_s": 46.42,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r3",
+          "finish_s": 46.5,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        }
+      ]
+    },
+    {
+      "submit_s": 1.84,
+      "total_s": 49.57,
+      "ok": 9,
+      "failed": 0,
+      "jobs": [
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r1",
+          "finish_s": 6.25,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r2",
+          "finish_s": 6.34,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://internshala.com/internship/detail/javascript-development-internship-in-pune-at-smaclify-technologies1795173831#r3",
+          "finish_s": 6.45,
+          "status": "SUCCESS",
+          "chunks_indexed": 23,
+          "rendered": false,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r2",
+          "finish_s": 31.71,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r1",
+          "finish_s": 34.84,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://unstop.com/internships/software-development-engineer-internship-hoogwayai-1805800#r3",
+          "finish_s": 35.02,
+          "status": "SUCCESS",
+          "chunks_indexed": 13,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r1",
+          "finish_s": 49.4,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r2",
+          "finish_s": 49.49,
+          "status": "SUCCESS",
+          "chunks_indexed": 8,
+          "rendered": true,
+          "error": null
+        },
+        {
+          "url": "https://internshipsatnhai.digitalindiacorporation.in/?utm_source=Netcore&utm_campaign=NHAI+Winter+Internship+Programme+2026-27&utm_medium=Email&utm_term=Campaign#r3",
+          "finish_s": 49.57,
+          "status": "SUCCESS",
+          "chunks_indexed": 9,
+          "rendered": true,
+          "error": null
+        }
+      ]
+    }
+  ]
+}
