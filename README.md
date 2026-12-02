@@ -25,6 +25,10 @@ Dossier is a retrieval-augmented research agent for internship hunting. It index
 | --- | --- | --- |
 | Paste several links at once and watch each one finish live | One conversation per link, with markdown answers and follow-ups | Answers use only the scraped text, or state that they could not find it |
 
+## Demo
+
+[Watch the demo](docs/demo.mp4)
+
 ## Architecture
 
 ```mermaid
