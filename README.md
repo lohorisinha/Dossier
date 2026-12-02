@@ -27,7 +27,7 @@ Dossier is a retrieval-augmented research agent for internship hunting. It index
 
 ## Demo
 
-[Watch the demo](docs/demo.mp4)
+https://github.com/user-attachments/assets/4e8c167e-fb8c-490c-8c2a-1eadf1233ff8
 
 ## Architecture
 
@@ -143,7 +143,7 @@ git clone https://github.com/lohorisinha/Dossier.git
 cd Dossier
 ```
 
-2. Create `backend/.env` with your keys. Upstash URLs must start with `rediss://` (two s's):
+2. Create `backend/.env` with your keys.
 
 ```
 GROQ_API_KEY=your_groq_api_key
@@ -158,7 +158,7 @@ docker compose up --build
 
 4. Open http://localhost:5173.
 
-`docker compose down` stops the stack and keeps the index. Never add `-v`, it deletes the index volume.
+`docker compose down` stops the stack and keeps the index.
 
 <details>
 <summary>Run on Kubernetes (kind)</summary>
